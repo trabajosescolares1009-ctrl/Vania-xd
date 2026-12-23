@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Aniaa te cuento xd</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #d4d0cc;
+    font-family: 'Crimson Text', serif;
+    overflow-x: hidden;
+}
+
+/* FONDO */
+
+.fondo {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+    radial-gradient(ellipse at center, #291313 0%, #100b0b 45%, #030303 100%);
+}
+
+.fondo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        transparent 40%,
+        #080808 100%
+    );
+}
+
+/* PORTADA */
+
+.portada {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    position: relative;
+}
+
+.etiqueta {
+    color: #a64b4b;
+    letter-spacing: 6px;
+    font-size: 13px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(45px, 9vw, 100px);
+    font-weight: 800;
+    color: #e2dada;
+    letter-spacing: 8px;
+    text-shadow: 0 0 25px #8b1515;
+    animation: aparecer 3s ease;
+}
+
+.subtitulo {
+    font-size: 22px;
+    font-style: italic;
+    color: #a49a9a;
+    margin-top: 20px;
+}
+
+.linea {
+    width: 100px;
+    height: 2px;
+    background: #852727;
+    margin: 35px auto;
+}
+
+.boton {
+    display: inline-block;
+    padding: 15px 40px;
+    border: 1px solid #783333;
+    color: #d9caca;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 3px;
+    font-size: 12px;
+    transition: 0.4s;
+}
+
+.boton:hover {
+    background: #681c1c;
+    box-shadow: 0 0 25px #8b1515;
+    color: white;
+}
+
+/* HISTORIA */
+
+.historia {
+    max-width: 850px;
+    margin: auto;
+    padding: 100px 30px;
+}
+
+.numero {
+    color: #873838;
+    letter-spacing: 5px;
+    font-size: 13px;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Cinzel', serif;
+    text-align: center;
+    font-size: 35px;
+    color: #d8cccc;
+    margin: 25px 0;
+}
+
+.historia p {
+    font-size: 21px;
+    line-height: 1.9;
+    color: #aaa1a1;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.cita {
+    border-left: 2px solid #8b2929;
+    padding: 20px 30px;
+    margin: 50px 0;
+    font-size: 25px;
+    font-style: italic;
+    color: #d2bebe;
+    background: linear-gradient(90deg, #281313, transparent);
+}
+
+.separador {
+    text-align: center;
+    color: #762a2a;
+    letter-spacing: 12px;
+    margin: 60px 0;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid #271717;
+    color: #655858;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+/* ANIMACION */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+        filter: blur(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* NIEBLA */
+
+.niebla {
+    position: fixed;
+    bottom: 0;
+    left: -100%;
+    width: 300%;
+    height: 200px;
+    background: linear-gradient(
+        transparent,
+        rgba(130,130,130,0.035),
+        transparent
+    );
+    filter: blur(25px);
+    animation: mover 18s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes mover {
+    from { transform: translateX(0); }
+    to { transform: translateX(35%); }
+}
+
+@media(max-width:600px) {
+    h1 {
+        letter-spacing: 3px;
+    }
+
+    .historia p {
+        font-size: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="fondo"></div>
+<div class="niebla"></div>
+
+<!-- PORTADA -->
+
+<section class="portada">
+
+    <div class="etiqueta">
+        Quedo bonito? :3
+    </div>
+
+    <h1>El keke malevolo🗣️🔥</h1>
+
+    <p class="subtitulo">
+        Lo hice ayer xd
+    </p>
+
+    <div class="linea"></div>
+
+    <a href="#historia" class="boton">
+        Seguir xd
+    </a>
+
+</section>
+
+
+
+<section class="historia" id="historia">
+
+    <div class="numero">Tengo cierto autismo</div>
+
+    <h2>En el cerro :v</h2>
+
+    <div class="linea"></div>
+
+    <p>
+        yayayay, mira, Primero q nada, tenia 13, estaba en primero o creo q segundo de secundaria, obviamente. Mi madre nos dijo para visitar a nuestro abuelo, que la verdad no quería ir, solo me fui por que mi padre me lo dijo y como buen hermano, arrastre al mio a ir también xd. La verdad, nose por que vivia en un lugar de bosque, NOSE POR QUE, puso su casa algo alejado por asi decirlo de donde había mas casa, ahora q lo pienso, por parte de la familia de mi madre es algo rara y por parte de mi padre es "Normal" q digamos pero es algo mas sana. Siguiendo con lo del lugar ese raro, puso su casa lejos de donde había mas vecinos y encima rodeado de bosque y para rematar se tenia que subir mucho para llegar. Para ser sincero, me gustaba la parte de la naturaleza, pero no me gustaba lo de las cosas abandonadas que la gente dejaba como casas y cosas asi. Lo que me da risa es que mi abuelo decía q si podíamos ir por ahí y mi madre decía q no, es como decir "Papa puedo ir a una cueva?" y te responde que si pero q no tardes y q la mama decía simplemente no, me da risa la comparación xd. La casa era de madera, tenia animales que los vecinos le confiaban a mi abuelo (cabras, vacas, 1 toro y lo q mas me gustaba 2 ovejitas) Eran los únicos q me gustaba acercarme. Parecen algo sucias pero si metes tu mano un poco mas dentro de la lana eran limpias y suavecitas. Nos quedamos 2 o 3 días creo. Al llegar el abuelo solo nos dijo que podíamos ir a esas cosas que abandonaron la gente q vivía antes ahí, pero cuando dejemos de ver la luz de la lampara de la casa no podíamos ir mas lejos por que hay malas cosas xd
+    </p>
+
+<p>
+<center>
+<img src="MamboDanceXd.gif" alt="Mambo" align="middle"/>
+</p>
+    <div class="separador">`(*>﹏<*)′</div>
+
+    <div class="numero">🗣️🔥.</div>
+
+</section>
+
+<footer>
+    Keke
+    <br><br>
+    David pendejo
+</footer>
+
+</body>
+</html>
